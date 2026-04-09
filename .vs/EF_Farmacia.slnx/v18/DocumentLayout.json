@@ -1,12 +1,207 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\ENE26\\EF_Farmacia\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E19392D6-BDD0-42E2-8C79-6904F8F12D15}|Farmacia.AppWeb\\Farmacia.AppWeb.csproj|c:\\ene26\\ef_farmacia\\farmacia.appweb\\models\\ventavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E19392D6-BDD0-42E2-8C79-6904F8F12D15}|Farmacia.AppWeb\\Farmacia.AppWeb.csproj|solutionrelative:farmacia.appweb\\models\\ventavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E19392D6-BDD0-42E2-8C79-6904F8F12D15}|Farmacia.AppWeb\\Farmacia.AppWeb.csproj|c:\\ene26\\ef_farmacia\\farmacia.appweb\\models\\productovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E19392D6-BDD0-42E2-8C79-6904F8F12D15}|Farmacia.AppWeb\\Farmacia.AppWeb.csproj|solutionrelative:farmacia.appweb\\models\\productovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E19392D6-BDD0-42E2-8C79-6904F8F12D15}|Farmacia.AppWeb\\Farmacia.AppWeb.csproj|c:\\ene26\\ef_farmacia\\farmacia.appweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E19392D6-BDD0-42E2-8C79-6904F8F12D15}|Farmacia.AppWeb\\Farmacia.AppWeb.csproj|solutionrelative:farmacia.appweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E19392D6-BDD0-42E2-8C79-6904F8F12D15}|Farmacia.AppWeb\\Farmacia.AppWeb.csproj|c:\\ene26\\ef_farmacia\\farmacia.appweb\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E19392D6-BDD0-42E2-8C79-6904F8F12D15}|Farmacia.AppWeb\\Farmacia.AppWeb.csproj|solutionrelative:farmacia.appweb\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E19392D6-BDD0-42E2-8C79-6904F8F12D15}|Farmacia.AppWeb\\Farmacia.AppWeb.csproj|c:\\ene26\\ef_farmacia\\farmacia.appweb\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E19392D6-BDD0-42E2-8C79-6904F8F12D15}|Farmacia.AppWeb\\Farmacia.AppWeb.csproj|solutionrelative:farmacia.appweb\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5361382-CD68-4528-AAB6-149D12A31023}|Farmacia.Entities\\Farmacia.Entities.csproj|c:\\ene26\\ef_farmacia\\farmacia.entities\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5361382-CD68-4528-AAB6-149D12A31023}|Farmacia.Entities\\Farmacia.Entities.csproj|solutionrelative:farmacia.entities\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5361382-CD68-4528-AAB6-149D12A31023}|Farmacia.Entities\\Farmacia.Entities.csproj|c:\\ene26\\ef_farmacia\\farmacia.entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5361382-CD68-4528-AAB6-149D12A31023}|Farmacia.Entities\\Farmacia.Entities.csproj|solutionrelative:farmacia.entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5361382-CD68-4528-AAB6-149D12A31023}|Farmacia.Entities\\Farmacia.Entities.csproj|c:\\ene26\\ef_farmacia\\farmacia.entities\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5361382-CD68-4528-AAB6-149D12A31023}|Farmacia.Entities\\Farmacia.Entities.csproj|solutionrelative:farmacia.entities\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5361382-CD68-4528-AAB6-149D12A31023}|Farmacia.Entities\\Farmacia.Entities.csproj|c:\\ene26\\ef_farmacia\\farmacia.entities\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5361382-CD68-4528-AAB6-149D12A31023}|Farmacia.Entities\\Farmacia.Entities.csproj|solutionrelative:farmacia.entities\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E19392D6-BDD0-42E2-8C79-6904F8F12D15}|Farmacia.AppWeb\\Farmacia.AppWeb.csproj|c:\\ene26\\ef_farmacia\\farmacia.appweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E19392D6-BDD0-42E2-8C79-6904F8F12D15}|Farmacia.AppWeb\\Farmacia.AppWeb.csproj|solutionrelative:farmacia.appweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11078D08-686E-4210-8249-51C8519E818A}|Financiera.Data\\Financiera.Data.csproj|c:\\ene26\\ef_farmacia\\financiera.data\\financiera.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{11078D08-686E-4210-8249-51C8519E818A}|Financiera.Data\\Financiera.Data.csproj|solutionrelative:financiera.data\\financiera.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VentaVM.cs",
+              "DocumentMoniker": "C:\\ENE26\\EF_Farmacia\\Farmacia.AppWeb\\Models\\VentaVM.cs",
+              "RelativeDocumentMoniker": "Farmacia.AppWeb\\Models\\VentaVM.cs",
+              "ToolTip": "C:\\ENE26\\EF_Farmacia\\Farmacia.AppWeb\\Models\\VentaVM.cs",
+              "RelativeToolTip": "Farmacia.AppWeb\\Models\\VentaVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T00:44:49.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductoVM.cs",
+              "DocumentMoniker": "C:\\ENE26\\EF_Farmacia\\Farmacia.AppWeb\\Models\\ProductoVM.cs",
+              "RelativeDocumentMoniker": "Farmacia.AppWeb\\Models\\ProductoVM.cs",
+              "ToolTip": "C:\\ENE26\\EF_Farmacia\\Farmacia.AppWeb\\Models\\ProductoVM.cs",
+              "RelativeToolTip": "Farmacia.AppWeb\\Models\\ProductoVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T00:44:18.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductoController.cs",
+              "DocumentMoniker": "C:\\ENE26\\EF_Farmacia\\Farmacia.AppWeb\\Controllers\\ProductoController.cs",
+              "RelativeDocumentMoniker": "Farmacia.AppWeb\\Controllers\\ProductoController.cs",
+              "ToolTip": "C:\\ENE26\\EF_Farmacia\\Farmacia.AppWeb\\Controllers\\ProductoController.cs",
+              "RelativeToolTip": "Farmacia.AppWeb\\Controllers\\ProductoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T00:43:24.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\ENE26\\EF_Farmacia\\Farmacia.AppWeb\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Farmacia.AppWeb\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\ENE26\\EF_Farmacia\\Farmacia.AppWeb\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "Farmacia.AppWeb\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T00:43:06.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\ENE26\\EF_Farmacia\\Farmacia.Entities\\Venta.cs",
+              "RelativeDocumentMoniker": "Farmacia.Entities\\Venta.cs",
+              "ToolTip": "C:\\ENE26\\EF_Farmacia\\Farmacia.Entities\\Venta.cs",
+              "RelativeToolTip": "Farmacia.Entities\\Venta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T22:47:00.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\ENE26\\EF_Farmacia\\Farmacia.Entities\\Usuario.cs",
+              "RelativeDocumentMoniker": "Farmacia.Entities\\Usuario.cs",
+              "ToolTip": "C:\\ENE26\\EF_Farmacia\\Farmacia.Entities\\Usuario.cs",
+              "RelativeToolTip": "Farmacia.Entities\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T22:46:39.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\ENE26\\EF_Farmacia\\Farmacia.Entities\\Categoria.cs",
+              "RelativeDocumentMoniker": "Farmacia.Entities\\Categoria.cs",
+              "ToolTip": "C:\\ENE26\\EF_Farmacia\\Farmacia.Entities\\Categoria.cs",
+              "RelativeToolTip": "Farmacia.Entities\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T22:46:12.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\ENE26\\EF_Farmacia\\Farmacia.Entities\\Producto.cs",
+              "RelativeDocumentMoniker": "Farmacia.Entities\\Producto.cs",
+              "ToolTip": "C:\\ENE26\\EF_Farmacia\\Farmacia.Entities\\Producto.cs",
+              "RelativeToolTip": "Farmacia.Entities\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T22:45:41.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\ENE26\\EF_Farmacia\\Farmacia.AppWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "Farmacia.AppWeb\\appsettings.json",
+              "ToolTip": "C:\\ENE26\\EF_Farmacia\\Farmacia.AppWeb\\appsettings.json",
+              "RelativeToolTip": "Farmacia.AppWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-07T22:40:58.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ENE26\\EF_Farmacia\\Farmacia.AppWeb\\Program.cs",
+              "RelativeDocumentMoniker": "Farmacia.AppWeb\\Program.cs",
+              "ToolTip": "C:\\ENE26\\EF_Farmacia\\Farmacia.AppWeb\\Program.cs",
+              "RelativeToolTip": "Farmacia.AppWeb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T22:40:55.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Financiera.Data",
+              "DocumentMoniker": "C:\\ENE26\\EF_Farmacia\\Financiera.Data\\Financiera.Data.csproj",
+              "RelativeDocumentMoniker": "Financiera.Data\\Financiera.Data.csproj",
+              "ToolTip": "C:\\ENE26\\EF_Farmacia\\Financiera.Data\\Financiera.Data.csproj",
+              "RelativeToolTip": "Financiera.Data\\Financiera.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-07T22:25:43.975Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
