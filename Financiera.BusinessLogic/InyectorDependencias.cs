@@ -1,10 +1,17 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Farmacia.Data.Infraestructure;
+using Farmacia.Data.Repositories;
+using Microsoft.Extensions.DependencyInjection;
 
 namespace Farmacia.BusinessLogic
 {
-    internal class InyectorDependencias
+    public static class InyectorDependencias
     {
+        public static void Inyeccion(this IServiceCollection services)
+        {
+            services.AddScoped<IMedicamento, MedicamentoRepositorio>();
+            services.AddScoped<IVenta, VentaRepositorio>();
+            services.AddScoped<IDetalleVenta, DetalleVentaRepositorio>();
+            services.AddScoped<MedicamentoServices>();
+        }
     }
 }

@@ -1,10 +1,55 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Farmacia.Data.Infraestructure;
+using Farmacia.Entities;
 
 namespace Farmacia.BusinessLogic
 {
-    internal class MedicamentoServices
+    public class MedicamentoServices
     {
+        private readonly IMedicamento medicamentoDB;
+        private readonly IVenta ventaDB;
+        private readonly IDetalleVenta detalleVentaDB;
+
+        public MedicamentoServices(IMedicamento medicamento, IVenta venta, IDetalleVenta detalleVenta)
+        {
+            medicamentoDB = medicamento;
+            ventaDB = venta;
+            detalleVentaDB = detalleVenta;
+        }
+
+        public List<Medicamento> ListarMedicamentos()
+        {
+            return medicamentoDB.Listar();
+        }
+
+        public List<Venta> ListarVentas()
+        {
+            return ventaDB.Listar();
+        }
+
+        public List<DetalleVenta> ListarDetallesVentas()
+        {
+            return detalleVentaDB.Listar();
+        }
+
+        public Medicamento ObtenerMedicamentoPorID(int id)
+        {
+            return medicamentoDB.ObtenerPorId((int)id);
+        }
+
+        public Venta ObtenerVentaPorID(int id)
+        {
+            return ventaDB.ObtenerPorId((int)id);
+        }
+
+        public DetalleVenta ObtenerDetalleVentaPorID(int id)
+        {
+            return detalleVentaDB.ObtenerPorId((int)id);
+        }
+
+        public Medicamento CrearMedicamento(Medicamento nuevoMedicamento)
+        {
+            int nuevoID = medicamentoDB.Registrar(nuevoMedicamento);
+            return medicamentoDB.ObtenerPorId(nuevoID);
+        }
     }
 }

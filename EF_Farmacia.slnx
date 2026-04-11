@@ -4,7 +4,7 @@
     <Project Path="Financiera.BusinessLogic/Farmacia.BusinessLogic.csproj" />
   </Folder>
   <Folder Name="/Data Layer/">
-    <Project Path="Financiera.Data/Financiera.Data.csproj" />
+    <Project Path="Financiera.Data/Farmacia.Data.csproj" />
   </Folder>
   <Folder Name="/Presentation Layer/">
     <Project Path="Farmacia.AppWeb/Farmacia.AppWeb.csproj" />

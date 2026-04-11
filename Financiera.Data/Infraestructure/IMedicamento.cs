@@ -1,10 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Farmacia.Entities;
 
 namespace Farmacia.Data.Infraestructure
 {
-    internal class IMedicamento
+    public interface IMedicamento: IGeneric<Medicamento>
     {
     }
 }
