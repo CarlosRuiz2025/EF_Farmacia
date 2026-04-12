@@ -6,12 +6,14 @@ namespace Farmacia.BusinessLogic
     public class MedicamentoServices
     {
         private readonly IMedicamento medicamentoDB;
+        private readonly ICategoria categoriaDB;
         private readonly IVenta ventaDB;
         private readonly IDetalleVenta detalleVentaDB;
 
-        public MedicamentoServices(IMedicamento medicamento, IVenta venta, IDetalleVenta detalleVenta)
+        public MedicamentoServices(IMedicamento medicamento, ICategoria categoria, IVenta venta, IDetalleVenta detalleVenta)
         {
             medicamentoDB = medicamento;
+            categoriaDB = categoria;
             ventaDB = venta;
             detalleVentaDB = detalleVenta;
         }
@@ -19,6 +21,11 @@ namespace Farmacia.BusinessLogic
         public List<Medicamento> ListarMedicamentos()
         {
             return medicamentoDB.Listar();
+        }
+
+        public List<Categoria> ListarCategorias()
+        {
+            return categoriaDB.Listar();
         }
 
         public List<Venta> ListarVentas()

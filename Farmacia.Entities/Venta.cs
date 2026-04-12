@@ -11,5 +11,11 @@ namespace Farmacia.Entities
         public int UsuarioID { get; set; }
         public decimal Total {  get; set; }
         public string Estado { get; set; }
+
+        public Venta()
+        {
+            Fecha = DateTime.Now;
+            Estado = "A";
+        }
     }
 }
