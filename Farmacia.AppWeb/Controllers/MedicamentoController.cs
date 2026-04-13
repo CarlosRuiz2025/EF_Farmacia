@@ -75,8 +75,23 @@ namespace Farmacia.AppWeb.Controllers
 
         public IActionResult Edit(int id)
         {
-            var medicamento = service.ObtenerMedicamentoPorID(id).ToViewModel().ToEntity();
+            var medicamento = service.ObtenerMedicamentoPorID(id).ToViewModel();
+            var listadoCategorias = service.ListarCategorias();
+            ViewBag.categorias = new SelectList(listadoCategorias, "ID", "Nombre");
             return View(medicamento);
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public IActionResult Edit(MedicamentoVM medicamentoModificado)
+        {
+            if (ModelState.IsValid)
+            {
+                var entidad = medicamentoModificado.ToEntity();
+                bool exito = service.ModificarMedicamento(entidad);
+            }
+            
+            return RedirectToAction("Details", new { id = medicamentoModificado.ID });
         }
 
         public IActionResult Delete(int id)

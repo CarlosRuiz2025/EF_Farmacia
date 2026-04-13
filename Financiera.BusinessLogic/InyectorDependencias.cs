@@ -12,6 +12,7 @@ namespace Farmacia.BusinessLogic
             services.AddScoped<ICategoria, CategoriaRepositorio>();
             services.AddScoped<IVenta, VentaRepositorio>();
             services.AddScoped<IDetalleVenta, DetalleVentaRepositorio>();
+            services.AddScoped<IUsuario, UsuarioRepositorio>();
             services.AddScoped<MedicamentoServices>();
         }
     }

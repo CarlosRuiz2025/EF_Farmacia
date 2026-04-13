@@ -9,13 +9,20 @@ namespace Farmacia.BusinessLogic
         private readonly ICategoria categoriaDB;
         private readonly IVenta ventaDB;
         private readonly IDetalleVenta detalleVentaDB;
+        private readonly IUsuario usuarioDB;
 
-        public MedicamentoServices(IMedicamento medicamento, ICategoria categoria, IVenta venta, IDetalleVenta detalleVenta)
+        public MedicamentoServices(IMedicamento medicamento, ICategoria categoria, IVenta venta, IDetalleVenta detalleVenta, IUsuario usuario)
         {
             medicamentoDB = medicamento;
             categoriaDB = categoria;
             ventaDB = venta;
             detalleVentaDB = detalleVenta;
+            usuarioDB = usuario;
+        }
+
+        public Usuario ValidarUsuario(string username, string contrasena)
+        {
+            return usuarioDB.Validar(username, contrasena);
         }
 
         public List<Medicamento> ListarMedicamentos()
@@ -57,6 +64,11 @@ namespace Farmacia.BusinessLogic
         {
             int nuevoID = medicamentoDB.Registrar(nuevoMedicamento);
             return medicamentoDB.ObtenerPorId(nuevoID);
+        }
+
+        public bool ModificarMedicamento(Medicamento medicamentoModificado)
+        {
+            return medicamentoDB.Modificar(medicamentoModificado);
         }
 
         public bool EliminarMedicamento(int id)

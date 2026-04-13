@@ -40,7 +40,19 @@ namespace Farmacia.Data.Repositories
 
         public bool Modificar(Medicamento entity)
         {
-            throw new NotImplementedException();
+            var exito = false;
+            using var conexion = new SqlConnection(cadenaConexion);
+            using var comando = new SqlCommand("ModificarMedicamento", conexion);
+            comando.CommandType = System.Data.CommandType.StoredProcedure;
+            comando.Parameters.AddWithValue("@Id", entity.ID);
+            comando.Parameters.AddWithValue("@Nombre", entity.Nombre);
+            comando.Parameters.AddWithValue("@CategoriaID", entity.CategoriaID);
+            comando.Parameters.AddWithValue("@Descripcion", entity.Descripcion);
+            comando.Parameters.AddWithValue("@Precio", entity.Precio);
+            comando.Parameters.AddWithValue("@Stock", entity.Stock);
+            conexion.Open();
+            exito = comando.ExecuteNonQuery() > 0;
+            return exito;
         }
 
         public Medicamento ObtenerPorId(int id)

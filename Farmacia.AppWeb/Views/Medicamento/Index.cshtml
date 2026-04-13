@@ -46,12 +46,21 @@
 
 <nav aria-label="Page Navigation">
     <ul class="pagination pagination-sm">
+        @**@
+        <li class="page-item @ViewBag.paginaActual <= 1 ? "disabled" : "")">
+            <a class="page-link" asp-route-page="@(ViewBag.paginaActual - 1)" asp-route-categoria="@ViewBag.categoriaActual" asp-route-nombre="@ViewBag.busquedaActual">Anterior</a>
+        </li>
         @for (int i = 0; i < ViewBag.paginas; i++)
         {
-            <li class="page-item @(ViewBag.paginaActual == (i + 1) ? "activate": "")">
+            @**@
+            <li class="page-item @(ViewBag.paginaActual == (i + 1) ? "active": "")">
                 <a class="page-link" asp-route-page="@(i + 1)" asp-route-categoria="@ViewBag.categoriaActual" asp-route-nombre="@ViewBag.busquedaActual">@(i + 1)</a>
             </li>
         }
+        @**@
+        <li class="page-item @ViewBag.paginaActual >= 1 ? "disabled" : "" )">
+            <a class="page-link" asp-route-page="@(ViewBag.paginaActual + 1)" asp-route-categoria="@ViewBag.categoriaActual" asp-route-nombre="@ViewBag.busquedaActual">Siguiente</a>
+        </li>
     </ul>
 </nav>
 
