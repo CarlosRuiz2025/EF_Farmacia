@@ -13,7 +13,7 @@
         {
             get
             {
-                return $"{Apellidos}, {Nombre}";
+                return $"{Nombre} {Apellidos}";
             }
         }
     }

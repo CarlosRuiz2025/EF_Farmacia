@@ -44,6 +44,7 @@ namespace Farmacia.Data.Repositories
             using var conexion = new SqlConnection(cadenaConexion);
             using var comando = new SqlCommand("ModificarDetalleVenta", conexion);
             comando.CommandType = System.Data.CommandType.StoredProcedure;
+            comando.Parameters.AddWithValue("@Id", entity.ID);
             comando.Parameters.AddWithValue("@VentaID", entity.VentaID);
             comando.Parameters.AddWithValue("@MedicamentoID", entity.MedicamentoID);
             comando.Parameters.AddWithValue("@Cantidad", entity.Cantidad);

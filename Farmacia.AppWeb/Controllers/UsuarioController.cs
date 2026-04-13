@@ -32,5 +32,11 @@ namespace Farmacia.AppWeb.Controllers
             ViewBag.Error = "Usuario o contraseña incorrectos.";
             return View();
         }
+
+        public IActionResult Logout()
+        {
+            HttpContext.Session.Clear();
+            return RedirectToAction("Login");
+        }
     }
 }
