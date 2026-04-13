@@ -25,6 +25,11 @@ namespace Farmacia.BusinessLogic
             return usuarioDB.Validar(username, contrasena);
         }
 
+        public List<Usuario> ListarUsuarios()
+        {
+            return usuarioDB.Listar();
+        }
+
         public List<Medicamento> ListarMedicamentos()
         {
             return medicamentoDB.Listar();
@@ -43,6 +48,11 @@ namespace Farmacia.BusinessLogic
         public List<DetalleVenta> ListarDetallesVentas()
         {
             return detalleVentaDB.Listar();
+        }
+
+        public Usuario ObtenerUsuarioPorID(int id)
+        {
+            return usuarioDB.ObtenerPorId((int)id);
         }
 
         public Medicamento ObtenerMedicamentoPorID(int id)
@@ -66,14 +76,46 @@ namespace Farmacia.BusinessLogic
             return medicamentoDB.ObtenerPorId(nuevoID);
         }
 
+        public Venta CrearVenta(Venta nuevoVenta)
+        {
+            int nuevoID = ventaDB.Registrar(nuevoVenta);
+            return ventaDB.ObtenerPorId(nuevoID);
+        }
+
+        public DetalleVenta CrearDetalleVenta(DetalleVenta nuevoDetalleVenta)
+        {
+            int nuevoID = detalleVentaDB.Registrar(nuevoDetalleVenta);
+            return detalleVentaDB.ObtenerPorId(nuevoID);
+        }
+
         public bool ModificarMedicamento(Medicamento medicamentoModificado)
         {
             return medicamentoDB.Modificar(medicamentoModificado);
         }
 
+        public bool ModificarVenta(Venta ventaModificado)
+        {
+            return ventaDB.Modificar(ventaModificado);
+        }
+
+        public bool ModificarDetalleVenta(DetalleVenta detalleVentaModificado)
+        {
+            return detalleVentaDB.Modificar(detalleVentaModificado);
+        }
+
         public bool EliminarMedicamento(int id)
         {
             return medicamentoDB.Eliminar(id);
+        }
+
+        public bool EliminarVenta(int id)
+        {
+            return ventaDB.Eliminar(id);
+        }
+
+        public bool EliminarDetalleVenta(int id)
+        {
+            return detalleVentaDB.Eliminar(id);
         }
     }
 }

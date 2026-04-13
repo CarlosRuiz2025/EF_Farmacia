@@ -44,7 +44,7 @@ namespace Farmacia.Data.Repositories
             using var conexion = new SqlConnection(cadenaConexion);
             using var comando = new SqlCommand("ModificarVenta", conexion);
             comando.CommandType = System.Data.CommandType.StoredProcedure;
-            comando.Parameters.AddWithValue("@Fecha", entity.Fecha);
+            comando.Parameters.AddWithValue("@Id", entity.UsuarioID);
             comando.Parameters.AddWithValue("@UsuarioID", entity.UsuarioID);
             comando.Parameters.AddWithValue("@Total", entity.Total);
             conexion.Open();
@@ -71,7 +71,6 @@ namespace Farmacia.Data.Repositories
             int nuevoID = -1;
             using var conexion = new SqlConnection(cadenaConexion);
             using var comando = new SqlCommand("RegistrarVenta", conexion);
-            comando.Parameters.AddWithValue("@Fecha", entity.Fecha);
             comando.Parameters.AddWithValue("@UsuarioID", entity.UsuarioID);
             comando.Parameters.AddWithValue("@Total", entity.Total);
             comando.CommandType = System.Data.CommandType.StoredProcedure;
@@ -89,7 +88,7 @@ namespace Farmacia.Data.Repositories
                 ID = reader.GetInt32(0),
                 Fecha = reader.GetDateTime(1),
                 UsuarioID = reader.GetInt32(2),
-                Total = reader.GetInt32(3),
+                Total = reader.GetDecimal(3),
                 Estado = reader.GetString(4)
             };
         }

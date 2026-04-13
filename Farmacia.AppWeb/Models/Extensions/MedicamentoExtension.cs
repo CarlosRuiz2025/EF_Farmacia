@@ -1,5 +1,4 @@
-﻿using Farmacia.Data.Infraestructure;
-using Farmacia.Entities;
+﻿using Farmacia.Entities;
 
 namespace Farmacia.AppWeb.Models.Extensions
 {

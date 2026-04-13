@@ -19,7 +19,7 @@
     </div>
     <div class="col-auto">
         <label for="medicamento" class="form-label">Medicamento</label>
-        <input class="form-control" type="text" name="medicamento" value="@ViewBag.busqueda" />
+        <input class="form-control" type="text" name="medicamento" value="@ViewBag.busquedaActual" />
     </div>
         <button type="submit" class="btn btn-primary">Submit</button>
 </form>
@@ -33,6 +33,8 @@
                 <div class="card-body">
                     <h5 class="card-title">@item.Nombre</h5>
                     <p class="card-text">@item.Descripcion</p>
+                    <p class="card-text">@item.Stock</p>
+                    <p class="card-text">S/.@item.Precio</p>
                     <td>
                         @Html.ActionLink("Editar", "Edit", new { id = item.ID }) |
                         @Html.ActionLink("Detalles", "Details", new { id = item.ID }) |

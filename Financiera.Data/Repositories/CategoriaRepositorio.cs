@@ -17,7 +17,13 @@ namespace Farmacia.Data.Repositories
         }
         public bool Eliminar(int id)
         {
-            throw new NotImplementedException();
+            using var conexion = new SqlConnection(cadenaConexion);
+            using var comando = new SqlCommand("EliminarCategoria", conexion);
+            comando.CommandType = System.Data.CommandType.StoredProcedure;
+            comando.Parameters.AddWithValue("@Id", id);
+            conexion.Open();
+            int filasAfectadas = comando.ExecuteNonQuery();
+            return filasAfectadas > 0;
         }
 
         public List<Categoria> Listar()
@@ -38,17 +44,40 @@ namespace Farmacia.Data.Repositories
 
         public bool Modificar(Categoria entity)
         {
-            throw new NotImplementedException();
+            var exito = false;
+            using var conexion = new SqlConnection(cadenaConexion);
+            using var comando = new SqlCommand("ModificarCategoria", conexion);
+            comando.CommandType = System.Data.CommandType.StoredProcedure;
+            comando.Parameters.AddWithValue("@Id", entity.Nombre);
+            conexion.Open();
+            exito = comando.ExecuteNonQuery() > 0;
+            return exito;
         }
 
         public Categoria ObtenerPorId(int id)
         {
-            throw new NotImplementedException();
+            Categoria categoria = null;
+            using var conexion = new SqlConnection(cadenaConexion);
+            using var comando = new SqlCommand("ObtenerCategoriaPorID", conexion);
+            comando.CommandType = System.Data.CommandType.StoredProcedure;
+            comando.Parameters.AddWithValue("@Id", id);
+            conexion.Open();
+            using var reader = comando.ExecuteReader();
+            reader.Read();
+            categoria = ConvertirReaderEnObjeto(reader);
+            return categoria;
         }
 
         public int Registrar(Categoria entity)
         {
-            throw new NotImplementedException();
+            int nuevoID = -1;
+            using var conexion = new SqlConnection(cadenaConexion);
+            using var comando = new SqlCommand("RegistrarCategoria", conexion);
+            comando.Parameters.AddWithValue("@Id", entity.Nombre);
+            comando.CommandType = System.Data.CommandType.StoredProcedure;
+            conexion.Open();
+            nuevoID = Convert.ToInt32(comando.ExecuteScalar());
+            return nuevoID;
         }
 
         #region . PRIVATE METHODS .

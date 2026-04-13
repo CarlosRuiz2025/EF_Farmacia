@@ -19,7 +19,17 @@ namespace Farmacia.Data.Repositories
 
         public List<Usuario> Listar()
         {
-            throw new NotImplementedException();
+            List<Usuario> listado = new List<Usuario>();
+            using var conexion = new SqlConnection(cadenaConexion);
+            using var comando = new SqlCommand("ListarUsuarios", conexion);
+            comando.CommandType = System.Data.CommandType.StoredProcedure;
+            conexion.Open();
+            using var reader = comando.ExecuteReader();
+            while (reader.Read())
+            {
+                listado.Add(ConvertirReaderEnObjeto(reader));
+            }
+            return listado;
         }
 
         public bool Modificar(Usuario entity)
@@ -29,7 +39,18 @@ namespace Farmacia.Data.Repositories
 
         public Usuario ObtenerPorId(int id)
         {
-            throw new NotImplementedException();
+            Usuario usuario = null;
+            using var conexion = new SqlConnection(cadenaConexion);
+            using var comando = new SqlCommand("ObtenerUsuarioPorID", conexion);
+            comando.CommandType = System.Data.CommandType.StoredProcedure;
+            comando.Parameters.AddWithValue("@Id", id);
+            conexion.Open();
+            using var reader = comando.ExecuteReader();
+            if (reader.Read())
+            {
+                usuario = ConvertirReaderEnObjeto(reader);
+            }
+            return usuario;
         }
 
         public int Registrar(Usuario entity)

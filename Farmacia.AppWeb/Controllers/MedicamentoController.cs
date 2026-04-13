@@ -22,7 +22,7 @@ namespace Farmacia.AppWeb.Controllers
             if (categoria  != null)
                 listadoMedicamentos = listadoMedicamentos.Where(m => m.CategoriaID == Convert.ToInt32(categoria)).ToList();
             var listadoCategorias = service.ListarCategorias();
-            int registrosPorPagina = 5;
+            int registrosPorPagina = 6;
             int totalMedicamentos = listadoMedicamentos.Count;
             int cantidadPaginas = Convert.ToInt32(Math.Ceiling((double)totalMedicamentos / registrosPorPagina));
             
