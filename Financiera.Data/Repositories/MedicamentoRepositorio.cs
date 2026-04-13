@@ -14,7 +14,13 @@ namespace Farmacia.Data.Repositories
         }
         public bool Eliminar(int id)
         {
-            throw new NotImplementedException();
+            using var conexion = new SqlConnection(cadenaConexion);
+            using var comando = new SqlCommand("EliminarMedicamento", conexion);
+            comando.CommandType = System.Data.CommandType.StoredProcedure;
+            comando.Parameters.AddWithValue("@Id", id);
+            conexion.Open();
+            int filasAfectadas = comando.ExecuteNonQuery();
+            return filasAfectadas > 0;
         }
 
         public List<Medicamento> Listar()
@@ -46,8 +52,10 @@ namespace Farmacia.Data.Repositories
             comando.Parameters.AddWithValue("@Id", id);
             conexion.Open();
             using var reader = comando.ExecuteReader();
-            reader.Read();
+            if (reader.Read())
+            { 
             medicamento = ConvertirReaderEnObjeto(reader);
+            }
             return medicamento;
         }
 
@@ -75,6 +83,12 @@ namespace Farmacia.Data.Repositories
             return new Medicamento
             {
                 ID = reader.GetInt32(0),
+                Nombre = reader.GetString(1),
+                CategoriaID = reader.GetInt32(2),
+                Descripcion = reader.GetString(3),
+                Precio = reader.GetDecimal(4),
+                Stock = reader.GetInt32(5),
+                ImagenURL = reader.GetString(6),
             };
         }
 

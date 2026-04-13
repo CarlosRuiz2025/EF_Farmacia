@@ -58,5 +58,10 @@ namespace Farmacia.BusinessLogic
             int nuevoID = medicamentoDB.Registrar(nuevoMedicamento);
             return medicamentoDB.ObtenerPorId(nuevoID);
         }
+
+        public bool EliminarMedicamento(int id)
+        {
+            return medicamentoDB.Eliminar(id);
+        }
     }
 }

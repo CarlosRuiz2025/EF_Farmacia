@@ -15,4 +15,8 @@
     <ProjectReference Include="..\Financiera.BusinessLogic\Farmacia.BusinessLogic.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="wwwroot\img\medicamentos\" />
+  </ItemGroup>
+
 </Project>

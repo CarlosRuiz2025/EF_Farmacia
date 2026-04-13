@@ -7,6 +7,8 @@ namespace Farmacia.AppWeb.Models.Extensions
     {
         public static MedicamentoVM ToViewModel(this Medicamento medicamento)
         {
+            if (medicamento == null) return new MedicamentoVM();
+
             return new MedicamentoVM
             {
                 ID = medicamento.ID,
@@ -15,7 +17,7 @@ namespace Farmacia.AppWeb.Models.Extensions
                 Descripcion = medicamento.Descripcion,
                 Precio = medicamento.Precio,
                 Stock = medicamento.Stock,
-                ImagenURL = medicamento.ImagenURL
+                ImagenRuta = medicamento.ImagenURL                
             };
         }
 
@@ -29,7 +31,7 @@ namespace Farmacia.AppWeb.Models.Extensions
                 Descripcion = medicamentoVM.Descripcion,
                 Precio = medicamentoVM.Precio,
                 Stock = medicamentoVM.Stock,
-                ImagenURL = medicamentoVM.ImagenURL
+
             };
         }
     }
