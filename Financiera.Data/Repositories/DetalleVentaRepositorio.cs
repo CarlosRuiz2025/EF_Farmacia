@@ -14,7 +14,13 @@ namespace Farmacia.Data.Repositories
         }
         public bool Eliminar(int id)
         {
-            throw new NotImplementedException();
+            using var conexion = new SqlConnection(cadenaConexion);
+            using var comando = new SqlCommand("EliminarDetalleVenta", conexion);
+            comando.CommandType = System.Data.CommandType.StoredProcedure;
+            comando.Parameters.AddWithValue("@Id", id);
+            conexion.Open();
+            int filasAfectadas = comando.ExecuteNonQuery();
+            return filasAfectadas > 0;
         }
 
         public List<DetalleVenta> Listar()
@@ -34,17 +40,46 @@ namespace Farmacia.Data.Repositories
 
         public bool Modificar(DetalleVenta entity)
         {
-            throw new NotImplementedException();
+            var exito = false;
+            using var conexion = new SqlConnection(cadenaConexion);
+            using var comando = new SqlCommand("ModificarDetalleVenta", conexion);
+            comando.CommandType = System.Data.CommandType.StoredProcedure;
+            comando.Parameters.AddWithValue("@VentaID", entity.VentaID);
+            comando.Parameters.AddWithValue("@MedicamentoID", entity.MedicamentoID);
+            comando.Parameters.AddWithValue("@Cantidad", entity.Cantidad);
+            comando.Parameters.AddWithValue("@PrecioUnitario", entity.PrecioUnitario);
+            conexion.Open();
+            exito = comando.ExecuteNonQuery() > 0;
+            return exito;
         }
 
         public DetalleVenta ObtenerPorId(int id)
         {
-            throw new NotImplementedException();
+            DetalleVenta detalleVenta = null;
+            using var conexion = new SqlConnection(cadenaConexion);
+            using var comando = new SqlCommand("ObtenerDetalleVentaPorID", conexion);
+            comando.CommandType = System.Data.CommandType.StoredProcedure;
+            comando.Parameters.AddWithValue("@Id", id);
+            conexion.Open();
+            using var reader = comando.ExecuteReader();
+            reader.Read();
+            detalleVenta = ConvertirReaderEnObjeto(reader);
+            return detalleVenta;
         }
 
         public int Registrar(DetalleVenta entity)
         {
-            throw new NotImplementedException();
+            int nuevoID = -1;
+            using var conexion = new SqlConnection(cadenaConexion);
+            using var comando = new SqlCommand("RegistrarDetalleVenta", conexion);
+            comando.Parameters.AddWithValue("@VentaID", entity.VentaID);
+            comando.Parameters.AddWithValue("@MedicamentoID", entity.MedicamentoID);
+            comando.Parameters.AddWithValue("@Cantidad", entity.Cantidad);
+            comando.Parameters.AddWithValue("@PrecioUnitario", entity.PrecioUnitario);
+            comando.CommandType = System.Data.CommandType.StoredProcedure;
+            conexion.Open();
+            nuevoID = Convert.ToInt32(comando.ExecuteScalar());
+            return nuevoID;
         }
 
         #region . PRIVATE METHODS .
@@ -54,6 +89,10 @@ namespace Farmacia.Data.Repositories
             return new DetalleVenta
             {
                 ID = reader.GetInt32(0),
+                VentaID = reader.GetInt32(1),
+                MedicamentoID = reader.GetInt32(2),
+                Cantidad = reader.GetInt32(3),
+                PrecioUnitario = reader.GetDecimal(4),
             };
         }
 
